@@ -15,8 +15,7 @@ there, so you can read, search, shop and cook without a connection. Pictures use
 6. [Meal Planner](#6-meal-planner)
 7. [Shopping lists](#7-shopping-lists)
 8. [Offline sync and the Outbox](#8-offline-sync-and-the-outbox)
-9. [Developer options](#9-developer-options)
-10. [If something goes wrong](#10-if-something-goes-wrong)
+9. [If something goes wrong](#9-if-something-goes-wrong)
 
 ## 1. Install and update
 
@@ -91,8 +90,7 @@ Open **Meal plan** from the navigation. The **Week** tab shows seven days with B
 - Remove an entry with its remove button.
 - **Shop week** puts the ingredients of the whole week's recipes on a new shopping list named "Meal Plan: …".
 
-The plan is the household's Mealie meal plan, so it needs the server to change it. The **Events** tab is described in
-[Developer options](#9-developer-options).
+The plan is the household's Mealie meal plan, so it needs the server to change it.
 
 ## 7. Shopping lists
 
@@ -121,19 +119,7 @@ listed under **Refused by the server** with **Retry** and **Discard change**. **
 photos for offline use. Only what you changed is sent, so edits of different fields by different people are both kept.
 Signing out removes saved data and drops unsent changes; the app tells you how many first.
 
-## 9. Developer options
-
-Some features are not part of Mealie itself. They live in a hidden menu so they stay off unless you want them.
-
-**To unlock:** open **Settings** and tap the app version in **About** seven times quickly. A message counts the last
-taps, then says **Developer options unlocked**; the **Developer options** button appears in Settings. Inside:
-
-- **Meals for Events** (off by default): menus for dinner parties or barbecues with guests, notes, courses and servings,
-  and **Add all to shopping list**. Events are stored only on this phone and are not synced with Mealie.
-- **Multi-word unit local fallback** (on by default): reads amounts such as "ст. л." when Mealie's parser drops them.
-- **Hide Developer options** removes the button again.
-
-## 10. If something goes wrong
+## 9. If something goes wrong
 
 | What you see | What to do |
 |---|---|

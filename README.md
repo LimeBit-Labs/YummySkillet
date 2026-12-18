@@ -12,7 +12,7 @@ Offline-first, bilingual (English / Русский), Android 8.0 and later.
 
 - Recipes, Cyrillic search and shopping lists stored on the phone: read and cook with no connection
 - Cooking mode: one step per screen, round timers that ring in the background, screen kept on
-- Meal plan by week; optional local "Events" menus
+- Meal plan by week
 - Create, edit and delete recipes (also offline), photos, import from a link
 - Shopping lists you can rename and delete; export and print recipes
 - Password or API-token sign-in, two server addresses, biometric lock, Demo Mode

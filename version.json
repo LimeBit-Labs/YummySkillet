@@ -1,15 +1,15 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.4.3",
-    "apkUrl":  "https://github.com/LimeBit-Labs/YummySkillet/releases/download/v1.4.3/YummySkillet-v1.4.3-release.apk",
-    "sha256":  "0615f5e7ec806ad5e0a69ddac1db4236866127282d31df9e110e7690d86b5a27",
-    "sizeBytes":  11821019,
-    "publishedAt":  "2026-12-18T18:40:07Z",
+    "versionCode":  15,
+    "versionName":  "1.4.4",
+    "apkUrl":  "https://github.com/LimeBit-Labs/YummySkillet/releases/download/v1.4.4/YummySkillet-v1.4.4-release.apk",
+    "sha256":  "399aae85bf71f22a74fd3cc7022bd74bf47a8e1c3aaa48f683cd65fc9bdb00af",
+    "sizeBytes":  11820991,
+    "publishedAt":  "2026-12-18T19:00:18Z",
     "notes":  {
                   "en":  "First public release of YummySkillet: Mealie sync, browsing and search, Cooking Mode with timers, Meal Planner, Shopping Lists (with rename/delete), offline sync/Outbox, Demo Mode, EN/RU localization, and in-app auto-updater.",
                   "ru":  "Первый публичный релиз YummySkillet: синхронизация с Mealie, просмотр и поиск рецептов, режим готовки с таймерами, планировщик питания, списки покупок (с переименованием и удалением), офлайн-синхронизация/Outbox, демо-режим, локализация EN/RU и встроенное автообновление."
               },
     "minAndroidSdk":  26,
     "mandatory":  false,
-    "minSupportedVersionCode":  14
+    "minSupportedVersionCode":  15
 }

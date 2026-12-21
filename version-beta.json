@@ -1,0 +1,14 @@
+{
+  "versionCode": 17,
+  "versionName": "1.5.1",
+  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet/releases/download/v1.5.1/YummySkillet-v1.5.1-release.apk",
+  "sha256": "ffe01c104e78f9a91f9e2abc8958ca884d3aabae78b2a66804c6d003fcc69a5c",
+  "sizeBytes": 11926223,
+  "publishedAt": "2026-12-21T15:56:54Z",
+  "notes": {
+    "en": "Added a last-checked timestamp and a persistent Update available button in Settings -> About when an update is deferred.",
+    "ru": "Добавлено время последней проверки и кнопка «Доступно обновление» в разделе Настройки → О приложении, если обновление было отложено."
+  },
+  "minAndroidSdk": 26,
+  "mandatory": false
+}

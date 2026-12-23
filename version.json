@@ -1,13 +1,13 @@
 {
-  "versionCode": 22,
-  "versionName": "1.6.4",
-  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet/releases/download/v1.6.4/YummySkillet-v1.6.4-release.apk",
-  "sha256": "c352792bd198ff674872cd87fcf9d2b3bbdecd36eaaf0516d9e84b4fcf9f5f43",
-  "sizeBytes": 12089603,
-  "publishedAt": "2026-12-23T03:45:07Z",
+  "versionCode": 23,
+  "versionName": "1.6.5",
+  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet/releases/download/v1.6.5/YummySkillet-v1.6.5-release.apk",
+  "sha256": "3c5745a01b306ca61e1ba444cf67c16ef2f61a0a4df02b28e1cb6a345ddd781c",
+  "sizeBytes": 12113235,
+  "publishedAt": "2026-12-23T16:42:33Z",
   "notes": {
-    "en": "Even more Christmas!",
-    "ru": "Ещё больше новогоднего настроения!"
+    "en": "Just a touch more Christmas. ✨",
+    "ru": "Ещё щепотка Рождества. ✨"
   },
   "minAndroidSdk": 26,
   "mandatory": false,

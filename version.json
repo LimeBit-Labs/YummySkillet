@@ -1,15 +1,15 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.5.0",
-    "apkUrl":  "https://github.com/LimeBit-Labs/YummySkillet/releases/download/v1.5.0/YummySkillet-v1.5.0-release.apk",
-    "sha256":  "6b7bcb18b323de9a66302129f7e6b23e53d0675e7366737f07dfafa2e230ddd3",
-    "sizeBytes":  11922831,
-    "publishedAt":  "2026-12-21T00:45:50Z",
-    "notes":  {
-                  "en":  "- Persistent Offline-Only Mode with full feature parity and two-way Mealie switching\n- Offline-first shopping list create, rename, and delete with Outbox sync\n- Portable ZIP recipe backup export/import with cover photos and conflict options\n- Scrollable What\u0027s new changelog in the Update dialog\n- Developer Options compatibility warning banner",
-                  "ru":  "- Постоянный режим «Только офлайн» с полным набором функций и переключением на сервер Mealie и обратно\n- Офлайн-создание, переименование и удаление списков покупок с синхронизацией через Outbox\n- Резервное копирование и восстановление рецептов в ZIP с обложками и выбором действий при конфликтах\n- Прокручиваемый список изменений «Что нового» в окне обновления\n- Предупреждение о совместимости в меню «Для разработчиков»"
-              },
-    "minAndroidSdk":  26,
-    "mandatory":  false,
-    "minSupportedVersionCode":  15
+  "versionCode": 18,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/LimeBit-Labs/YummySkillet/releases/download/v1.6.0/YummySkillet-v1.6.0-release.apk",
+  "sha256": "7413dbe579bbe2592b300958e35a19f1d470cc07f630df3c7dc0c5c9b3e2ed6e",
+  "sizeBytes": 12055903,
+  "publishedAt": "2026-12-23T02:30:21Z",
+  "notes": {
+    "en": "Added the 5-step Shopping Planner (with unit conversion, pantry check, and pack-size rounding), a toggleable Christmas seasonal theme (default on; can be turned off in Settings -> Cooking Mode & Preferences), a last-checked timestamp, and a persistent Update available button in Settings -> About when an update is deferred.",
+    "ru": "Добавлен 5-шаговый планировщик покупок (конвертация единиц, проверка запасов дома и округление до размеров упаковок), переключаемая новогодняя тема (включена по умолчанию; можно отключить в Настройки → Готовка и настройки), время последней проверки и кнопка «Доступно обновление» в разделе Настройки → О приложении, если обновление было отложено."
+  },
+  "minAndroidSdk": 26,
+  "mandatory": false,
+  "minSupportedVersionCode": 15
 }
